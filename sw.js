@@ -1,6 +1,6 @@
 /* Mapa de Caídas — service worker */
-const VERSION = 'caidas-v1.7.0';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './hoopo-tema.css', './fonts/inter-latin-400-normal.woff2', './fonts/inter-latin-500-normal.woff2', './fonts/inter-latin-600-normal.woff2', './fonts/playfair-display-latin-500-normal.woff2', './fonts/jetbrains-mono-latin-400-normal.woff2', './fonts/jetbrains-mono-latin-500-normal.woff2'];
+const VERSION = 'caidas-v1.6.1';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 const TILES = 'caidas-tiles';
 const MAX_TILES = 600;
 
